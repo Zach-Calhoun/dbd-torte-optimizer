@@ -1,0 +1,35 @@
+{
+  "checkpoints": [3, 5, 10, 12, 15, 20, 25, 28, 30, 35, 40, 42, 45, 50],
+  "start_level": 1,
+  "max_level": 50,
+  "auto_detect_start_level": true,
+  "start_level_region": {
+    "left": 360,
+    "top": 42,
+    "width": 320,
+    "height": 52
+  },
+  "level_detect_timeout_seconds": 4.0,
+  "level_ocr_min_confidence": 0.20,
+  "confidence": 0.88,
+  "search_timeout_seconds": 5.0,
+  "screen_settle_seconds": 0.35,
+  "after_click_delay_seconds": 0.18,
+  "missing_cake_policy": "skip",
+  "templates": {
+    "cake": "templates/cake.png",
+    "bloodweb_anchor": "templates/bloodweb_anchor.png",
+    "autobuy_button": "templates/autobuy_button.png",
+    "autobuy_increase": "templates/autobuy_increase.png",
+    "autobuy_confirm": "templates/autobuy_confirm.png",
+    "confirm_results": "templates/confirm_results.png"
+  },
+  "regions": {
+    "cake": null,
+    "bloodweb_anchor": null,
+    "autobuy_button": null,
+    "autobuy_increase": null,
+    "autobuy_confirm": null,
+    "confirm_results": null
+  }
+}
