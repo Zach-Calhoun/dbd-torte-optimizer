@@ -12,9 +12,20 @@
   "level_detect_timeout_seconds": 4.0,
   "level_ocr_min_confidence": 0.20,
   "confidence": 0.88,
+  "cake_search_timeout_seconds": 8.0,
+  "cake_confidence_floor": 0.72,
+  "debug_on_find_failure": true,
   "search_timeout_seconds": 5.0,
   "screen_settle_seconds": 0.35,
   "after_click_delay_seconds": 0.18,
+  "autobuy_increment_click_delay_seconds": 0.14,
+  "post_autobuy_level_detect_timeout_seconds": 8.0,
+  "click_hold_seconds": 0.25,
+  "mouse_move_duration_seconds": 0.16,
+  "hover_park_position": {
+    "x": 20,
+    "y": 200
+  },
   "missing_cake_policy": "skip",
   "templates": {
     "cake": "templates/cake.png",
